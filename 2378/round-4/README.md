@@ -303,3 +303,54 @@ Rejected: as screen 47.
 |---|---|
 | <img src="new-47c-export-gsas2.png" width="420"> | <img src="../round-3/new-47c-export-gsas2.png" width="420"> |
 | <img src="new-47c-export-gsas2-dark.png" width="420"> | <img src="../round-3/new-47c-export-gsas2-dark.png" width="420"> |
+
+## Round 4b: the fixes for your round-4 notes
+
+Built on the swap's branch, [PR #2369](https://github.com/yue-here/rietx/pull/2369). Whole windows at 1440 × 900, the page served at `/`. Each pair sets round 4b beside round 4. Claude wrote this section.
+
+**07. Background graph.**
+
+Your note: "background: drop the title completely, since it's aleady in the tab. Can we drop the +- in the band size too? looks cluttered. Either use it once or not at all."
+
+What changed: The title is gone, so nothing is cut at this width. The band reads `Band ± 3 15 60 esd`, with the ± once. Once rather than never, so the numbers still read as half-widths without a hover. While pending holds redraw the band, the title line says `Preview`.
+
+| Round 4b | Round 4 |
+|---|---|
+| <img src="4b-07-background.png" width="420"> | <img src="new-07-background.png" width="420"> |
+| <img src="4b-07-background-dark.png" width="420"> | <img src="new-07-background-dark.png" width="420"> |
+
+**02b. Choose a folder.**
+
+Your note: "for choose a folder, does every existing folder get a edge-connected rounded rectangle? this feels inconsistent with our aesthetics."
+
+What changed: Yes, each was an outlined button. Each folder is now a row, drawn as the start screen's Recent list draws one. A row has no outline and no ground at rest. The row under the pointer takes the hover ground, as `nac.rex/` does here.
+
+| Round 4b | Round 4 |
+|---|---|
+| <img src="4b-02b-folder-browser.png" width="420"> | <img src="new-02b-folder-browser.png" width="420"> |
+| <img src="4b-02b-folder-browser-dark.png" width="420"> | <img src="new-02b-folder-browser-dark.png" width="420"> |
+
+**08. Structure viewer.**
+
+Your note: "structure viewer: are the atoms toggle-able? aside from balls or ellipsoids, we should also be able to switch them on/off."
+
+What changed: They were not, as a whole. Each species could be hidden alone. An `Atoms` box now heads the species in the key, as `Polyhedra` heads its group. It starts ticked. Untick it and the balls or ellipsoids go, while the bonds and polyhedra stay. The species switches still hide a species' bonds.
+
+| Round 4b, atoms on | Round 4 |
+|---|---|
+| <img src="4b-08-structure.png" width="420"> | <img src="new-08-structure.png" width="420"> |
+| <img src="4b-08-structure-dark.png" width="420"> | <img src="new-08-structure-dark.png" width="420"> |
+
+| Round 4b, atoms off, light | Round 4b, atoms off, dark |
+|---|---|
+| <img src="4b-08b-structure-atoms-off.png" width="420"> | <img src="4b-08b-structure-atoms-off-dark.png" width="420"> |
+
+**48. The formula name list's instrument names.**
+
+Your answer to round 3's question: "go on all".
+
+What changed: An instrument value is listed by the short name the formula reader takes, `geometry.sample_displacement` for `instrument.geometry.sample_displacement`. A short name is used only where the reader takes it back to the same value. Fluorapatite's popover is now 42.4em wide, down from 48.9em, and no name is cut.
+
+| Round 4b, light | Round 4b, dark |
+|---|---|
+| <img src="4b-48-formula-names.png" width="420"> | <img src="4b-48-formula-names-dark.png" width="420"> |
