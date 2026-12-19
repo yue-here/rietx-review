@@ -8,8 +8,6 @@ Not merged: [rietx#2381](https://github.com/yue-here/rietx/pull/2381).
 
 Five questions, each with a built answer and a lean. Reply "go with your leans", or name the exceptions, such as "2 no tint".
 
-**Known slip, being fixed:** when you look back at an older step, the graph's legend still says "Last fit". It will name the step, as the title does.
-
 1. **What the option is called.** The window starts with `rietx gui --watch my_sample.rex`. The word matches `rietx watch`, which does the same job today. `--view` and `--follow` say less. `--read-only` is taken: on `rietx watch` it also removes Stop, and here Stop stays.
    Lean: `--watch`.
 
@@ -20,7 +18,7 @@ Five questions, each with a built answer and a lean. Reply "go with your leans",
    |---|---|
    | <img src="top-before-light.png" width="420"> | <img src="top-after-light.png" width="420"> |
 
-3. **Looking at an older step.** History gets a Show button on each step. Pressing it draws that step in every panel, and the window stops following. The graph's title then names the step. The bar counts what has landed since, and Back to live follows again. Grafana, VS Code Live Share and Figma work this way. The other choice is to jump back to the newest step whenever one lands, which takes the page away from someone reading it.
+3. **Looking at an older step.** History gets a Show button on each step. Pressing it draws that step in every panel, and the window stops following. Every graph's title and the curve's key then name the step. The bar counts what has landed since, and Back to live follows again. Grafana, VS Code Live Share and Figma work this way. The other choice is to jump back to the newest step whenever one lands, which takes the page away from someone reading it.
    Lean: stay, as built.
 
    | Following | Looking back |
