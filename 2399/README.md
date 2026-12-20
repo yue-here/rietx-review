@@ -6,12 +6,12 @@ request [2405](https://github.com/yue-here/rietx/pull/2405). Asked for by the ma
 
 ## What to decide
 
-1. **Do the two filters look right as drop-down lists under the search field?** They take the
-   search field's own border and height. Each holds one choice, so `cubic` with `F` gives the 14
-   F-centred cubic settings. The alternative is a row of buttons for the centring (Any, A, B, C, F,
-   I, P, R), one click each and always visible. The seven crystal systems are too long for a row of
-   buttons at this width, so the two filters would then look different.
-   Lean: the two drop-down lists, because they match each other and take one line.
+1. **Does the filter row look right now?** On the first round the maintainer said the arrows sat
+   too close to the edge, and that the two boxes looked haphazard with white space on their right
+   (2026-12-20). Each arrow is now the one the GUI's menu buttons use, set as far from the right
+   edge as the words are from the left. The two boxes are equal, and together as wide as the search
+   field and its Preview button.
+   Lean: yes, because both edges now line up with the row above and the list below.
 
    | As the dialog opens | `cubic` and `F` set, a row clicked |
    |---|---|
