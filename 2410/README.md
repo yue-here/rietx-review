@@ -1,4 +1,44 @@
-# WP-2410 — icons in the narrow window, tooltips, and the status bar
+# WP-2410 — icons, tooltips and the status bar
+
+## Second round: one thing to decide
+
+**Which picture should Interactive have?** You asked to see the curve with a handle. There are two ways
+to draw it. The sliders are what the build has now.
+
+| Order | In the wide window |
+|---|---|
+| sliders, S-curve with a handle, peak with a handle | <img src="interactive-strip-light.png" width="560"> |
+| the same, dark | <img src="interactive-strip-dark.png" width="560"> |
+
+In the narrow window, in the same order from left to right:
+
+| Light | Dark |
+|---|---|
+| <img src="interactive-rail-light.png" width="192"> | <img src="interactive-rail-dark.png" width="192"> |
+
+The peak with a handle looks like the Peaks icon above it, now that Peaks has lost its inner line.
+The S-curve does not look like any other icon, but it is not what the tab holds. Lean: keep the sliders,
+which now have the word beside them in a wide window. The S-curve is the second choice.
+
+## What the second round changed
+
+The Peaks icon has no inner line. A wide window has the icons beside the words. Where a panel is too
+narrow for both, the words stay.
+
+<img src="round2-wide-light.png" width="840">
+
+A second click on the current icon hides its panel. Here is the window before and after a click on
+Pattern.
+
+<img src="round2-second-click.png" width="840">
+
+Every tab has a key, and `?` lists them.
+
+<img src="round2-keys.png" width="640">
+
+---
+
+# First round (you answered "Icons look good")
 
 The fluorapatite example after one fit, with an agent's proposals waiting. "Before" is `main` at
 `e691aedab`. "After" is the branch `wp2410-icons-and-tooltips`. Light theme at 2x.
