@@ -1,8 +1,8 @@
 # WP-2410 — icons, tooltips and the status bar
 
-## Second round: one thing to decide
+## Second round: two things to decide
 
-**Which picture should Interactive have?** You asked to see the curve with a handle. There are two ways
+**1. Which picture should Interactive have?** You asked to see the curve with a handle. There are two ways
 to draw it. The sliders are what the build has now.
 
 | Order | In the wide window |
@@ -20,10 +20,16 @@ The peak with a handle looks like the Peaks icon above it, now that Peaks has lo
 The S-curve does not look like any other icon, but it is not what the tab holds. Lean: keep the sliders,
 which now have the word beside them in a wide window. The S-curve is the second choice.
 
+**2. Where a panel is too narrow for icons and words, should the icons go?** In a side by side window
+narrower than about 1220 px, the graphs panel opens too narrow for both. Its icons go and its words
+stay, while the model's tabs keep both. Lean: as built. The other choice is to open the graphs about
+50 px wider there, which takes that width from the atom table.
+
+<img src="round2-narrow-strip.png" width="840">
+
 ## What the second round changed
 
-The Peaks icon has no inner line. A wide window has the icons beside the words. Where a panel is too
-narrow for both, the words stay.
+The Peaks icon has no inner line. A wide window has the icons beside the words.
 
 <img src="round2-wide-light.png" width="840">
 
