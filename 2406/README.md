@@ -28,6 +28,8 @@ The refinement window at 1440 × 900 on the shipped fluorapatite example. It was
    |---|---|---|
    | <img src="a-preview-light.png" width="280"> | <img src="b-preview-light.png" width="280"> | <img src="c-preview-light.png" width="280"> |
 
+   One case needs no picture. Press `Apply` on a further edit from that step, and the curve on screen stays as it was, now one step behind the values. The title then names the step it was drawn for, `Step n0007`, as the watching window names an older step. That holds whichever word you pick. Say so if you want it otherwise.
+
    **Confidence.** A lean. The choice turns on whether the word must say that no fit was run. A says whose values these are and leaves the missing fit to be inferred. If you think people will miss that, C is the pick. Changing the word later is one line of code.
 
 <details>
