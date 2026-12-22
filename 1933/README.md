@@ -63,7 +63,7 @@ The example is a made-up rutile file that states a = 4.594 Å and c = 2.959 Å a
    - **GSAS-II 5.8.4** opens a window titled `Read Warning` with the reader's messages as soon as a file is read. I read this in its source. It does not read this rutile file at all, because a cell value is missing.
    - **TOPAS and FullProf:** not checked. From memory, I know of no such message in either.
 
-   A pop-up window is left out of the options. It would interrupt every import, and rietx shows its other reading notes without one.
+   A pop-up window is left out of the options. It would stop you at each file that needed a change, and rietx shows its other reading notes without one.
 
    ### Recommendation
 
