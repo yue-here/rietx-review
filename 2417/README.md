@@ -1,62 +1,71 @@
-# WP-2417 — History in the right-hand panel, as two tabs or as one
+# WP-2417 — One History tab, as a timeline, a graph or a table
 
-rietx's window on its fluorapatite example, with a plan run, two offers from an agent and one
-later edit. The person accepted the first offer and then went back from it. They declined the
-second. Pictures are at 1440 px and at 382 px, the narrowest window. "Today" is the window on
-`main`. "Two tabs" is built, on branch `wp2417-history-right-panel`. "One tab" is a prototype
-that is in no branch. Its Compare works and its Restore does nothing yet.
+One tab on the right, History, now holds every step and the agent's work. The Agent tab is gone.
+It is built, on branch `wp2417-one-history-tab`. The first pictures are of a history made to be
+hard to read: 60 steps with 12 tries that were left, 2 of them inside other tries, and 5 offers
+from an agent. Its Rwp values are invented. The last ones are of rietx's fluorapatite example.
+The page before this one compared two tabs with one:
+[2417 at 0088763](https://github.com/yue-here/rietx-review/blob/0088763ff91ae303f67c11ff92c15536e9272129/2417/README.md).
 
 ## What to decide
 
-1. **Should History and Agent be two tabs, or one?** With two tabs, History lists every step with
-   its branches drawn, and Agent lists runs, offers and notes. With one tab, the list of runs,
-   offers and notes is the history. Each row opens to its steps, and every row and step has
-   Compare and Restore. The agent's status line and note box show only while an agent is attached.
+1. **Does the Graph stay readable with this much backtracking?** The way to the current fit is
+   drawn whole. The other tries from one step fold into one row, such as "3 other tries from here,
+   10 steps, lowest Rwp 8.71 %". A click opens it in place, and Unfold all opens every one. A
+   branch with an offer that waits, or with a note of yours, stays drawn. Nothing is deleted.
 
-   Lean: one tab, because the two lists hold the same steps and a person has to match them up by
-   eye. It gives up two things. The branch lines are not drawn, and a single stage is one click
-   further away. If you read the branches from those lines, two tabs is the better answer.
+   Lean: yes. The 60 steps take 21 rows, with 5 notes and
+   agent lines under them, and three lanes. Unfolded, they still take three lanes.
 
-   | Two tabs: History | Two tabs: Agent |
+   | Graph, folded | Graph, the first fold open |
    |---|---|
-   | <img src="built-history-wide-light.png" width="420"> | <img src="built-agent-wide-light.png" width="420"> |
+   | <img src="heavy-graph-wide-light.png" width="420"> | <img src="heavy-graph-open-wide-light.png" width="420"> |
 
-   | One tab, an agent attached | One tab, the first offer opened | One tab, no agent |
-   |---|---|---|
-   | <img src="onetab-list-wide-light.png" width="300"> | <img src="onetab-opened-wide-light.png" width="300"> | <img src="onetab-alone-wide-light.png" width="300"> |
+2. **Are Timeline, Graph and Table the right names for the three views?** Timeline opens first,
+   and the window keeps your choice. A note or offer has the same row and buttons in Timeline and
+   in Graph. Table has one row for each step, and a click on a heading sorts it.
 
-## Today, and what is built
+   Lean: yes. Timeline says that the list is in order of time. The other two are your words.
 
-Today the first offer reads "declined" though the person had accepted it, and neither offer has a
-button. In History the long note pushes every row's Rwp, Compare and Restore out of the window.
+   | Timeline, 34 rows | Table, 60 rows |
+   |---|---|
+   | <img src="heavy-timeline-wide-light.png" width="420"> | <img src="heavy-table-wide-light.png" width="420"> |
 
-| Today: Agent tab | Today: History, scrolled to its end |
-|---|---|
-| <img src="today-agent-wide-light.png" width="420"> | <img src="today-history-wide-light.png" width="420"> |
+Two choices to know of. A fold says "lowest Rwp" and does not say "best", because the lowest Rwp is
+not always the best model. A try is drawn directly under the step it left, so the Graph is not in
+order of time. The Timeline is.
 
-In the built version a click opens a step under its row, with Make current and Compare values….
+The whole window at 1440 × 900. The pictures above are of a taller window, to show more of each list.
 
-<img src="built-opened-wide-light.png" width="420">
+<img src="heavy-window-wide-light.png" width="850">
 
-At 382 px:
+## The small example
 
-| Today | Two tabs: History | Two tabs: a step opened | Two tabs: Agent |
+A plan run, an offer accepted and then left, an offer declined, a note and one later edit.
+
+| Timeline | Graph | Table |
+|---|---|---|
+| <img src="small-timeline-wide-light.png" width="300"> | <img src="small-graph-wide-light.png" width="300"> | <img src="small-table-wide-light.png" width="300"> |
+
+## The narrowest window, 382 px
+
+| Graph, folded | Graph, a fold open | Timeline | Table |
 |---|---|---|---|
-| <img src="today-history-narrow-light.png" width="210"> | <img src="built-history-narrow-light.png" width="210"> | <img src="built-opened-narrow-light.png" width="210"> | <img src="built-agent-narrow-light.png" width="210"> |
+| <img src="heavy-graph-narrow-light.png" width="210"> | <img src="heavy-graph-open-narrow-light.png" width="210"> | <img src="heavy-timeline-narrow-light.png" width="210"> | <img src="heavy-table-narrow-light.png" width="210"> |
 
-| Today: Agent | One tab | One tab, opened | One tab, no agent |
-|---|---|---|---|
-| <img src="today-agent-narrow-light.png" width="210"> | <img src="onetab-list-narrow-light.png" width="210"> | <img src="onetab-opened-narrow-light.png" width="210"> | <img src="onetab-alone-narrow-light.png" width="210"> |
+| Small example: Timeline | Graph | Table |
+|---|---|---|
+| <img src="small-timeline-narrow-light.png" width="210"> | <img src="small-graph-narrow-light.png" width="210"> | <img src="small-table-narrow-light.png" width="210"> |
 
 <details>
 <summary>Dark theme</summary>
 
-| Two tabs: History | Two tabs: Agent |
+| Graph, folded | Timeline |
 |---|---|
-| <img src="built-history-wide-dark.png" width="420"> | <img src="built-agent-wide-dark.png" width="420"> |
+| <img src="heavy-graph-wide-dark.png" width="420"> | <img src="heavy-timeline-wide-dark.png" width="420"> |
 
-| One tab | One tab, opened | One tab, no agent |
-|---|---|---|
-| <img src="onetab-list-wide-dark.png" width="300"> | <img src="onetab-opened-wide-dark.png" width="300"> | <img src="onetab-alone-wide-dark.png" width="300"> |
+| Small example: Timeline | Graph |
+|---|---|
+| <img src="small-timeline-wide-dark.png" width="420"> | <img src="small-graph-wide-dark.png" width="420"> |
 
 </details>
